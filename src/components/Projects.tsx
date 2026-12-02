@@ -43,11 +43,12 @@ const projects = [
   {
     name: "plyrix",
     description:
-      "Synced lyrics for your Plex music library from a self-hosted copy of the LRCLIB database. Every lookup stays on your machine, and audio files are never written.",
-    tech: ["Python", "CLI", "Plex", "Self-Hosted"],
+      "Synced lyrics from your homelab, not someone else's cloud. plyrix matches your music to a lyrics database you host yourself and never touches an audio file. Tested with Plex; Navidrome and Jellyfin read the same lyric files.",
+    tech: ["Python", "CLI", "Homelab", "Self-Hosted"],
     url: "https://patrickclery.com/plyrix/",
     highlight: "Self-Hosted Media Tooling",
     icon: Music,
+    preview: "/images/plyrix-preview.svg",
   },
   {
     name: "jetbrains-macos-to-linux",

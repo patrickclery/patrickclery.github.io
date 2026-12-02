@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>A phone playing a song with scrolling lyrics, served by a home server that holds a music server, plyrix and a lyrics database</title>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .now { display: none; }
+      .now.still { display: inline; opacity: 1; }
+    }
+  </style>
+  <defs>
+    <marker id="lime" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#a3ff3c"/>
+    </marker>
+    <marker id="ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#F8FAFC"/>
+    </marker>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.9">
+      <stop offset="0" stop-color="#a3ff3c" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#a3ff3c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#0F172A"/>
+  <rect width="960" height="540" fill="url(#glow)"/>
+
+  <!-- The home server, as a house cut open -->
+  <g>
+    <rect x="433" y="196" width="446" height="318" rx="12" fill="#000" fill-opacity="0.5"/>
+    <rect x="426" y="188" width="460" height="318" rx="12" fill="#0B1220" stroke="#F8FAFC" stroke-width="4"/>
+    <path d="M396 190 L656 46 L916 190 Z" fill="#115e59" stroke="#F8FAFC" stroke-width="4" stroke-linejoin="round"/>
+    <text x="656" y="164" text-anchor="middle" font-size="23" font-weight="700" letter-spacing="2.5" fill="#fff">YOUR HOME SERVER</text>
+    <path d="M656 400 V388" stroke="#F8FAFC" stroke-width="4" marker-end="url(#ink)"/>
+    <path d="M656 306 V294" stroke="#F8FAFC" stroke-width="4" marker-end="url(#ink)"/>
+    <rect x="462" y="218" width="400" height="74" rx="12" fill="#000" fill-opacity="0.5"/>
+    <rect x="456" y="212" width="400" height="74" rx="12" fill="#1E293B" stroke="#F8FAFC" stroke-width="3"/>
+    <text x="656" y="259" text-anchor="middle" font-size="29" font-weight="700" fill="#F8FAFC">Music server</text>
+    <rect x="462" y="312" width="400" height="74" rx="12" fill="#000" fill-opacity="0.5"/>
+    <rect x="456" y="306" width="400" height="74" rx="12" fill="#115e59" stroke="#F8FAFC" stroke-width="3"/>
+    <text x="656" y="353" text-anchor="middle" font-size="29" font-weight="700" fill="#F8FAFC">plyrix</text>
+    <rect x="462" y="406" width="400" height="74" rx="12" fill="#000" fill-opacity="0.5"/>
+    <rect x="456" y="400" width="400" height="74" rx="12" fill="#1E293B" stroke="#F8FAFC" stroke-width="3"/>
+    <text x="656" y="447" text-anchor="middle" font-size="29" font-weight="700" fill="#F8FAFC">Lyrics database</text>
+  </g>
+
+  <!-- The phone asks, the server answers -->
+  <path d="M300 236 H446" fill="none" stroke="#a3ff3c" stroke-width="5" stroke-dasharray="12 9" stroke-linecap="round" marker-end="url(#lime)"/>
+  <path d="M456 268 H310" fill="none" stroke="#a3ff3c" stroke-width="5" stroke-dasharray="12 9" stroke-linecap="round" marker-end="url(#lime)"/>
+
+  <!-- The phone: an invented music app, its lyric lines lighting up in turn -->
+  <g transform="translate(70 40)">
+    <rect x="8" y="8" width="210" height="460" rx="32" fill="#000" fill-opacity="0.5"/>
+    <rect width="210" height="460" rx="32" fill="#1c2526" stroke="#F8FAFC" stroke-width="4"/>
+    <rect x="12" y="12" width="186" height="436" rx="22" fill="#0d1517"/>
+    <rect x="82" y="22" width="46" height="7" rx="3.5" fill="#2c3839"/>
+    <rect x="45" y="46" width="120" height="120" rx="14" fill="#115e59"/>
+    <circle cx="105" cy="106" r="36" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="105" cy="106" r="20" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="105" cy="106" r="6" fill="#fff" fill-opacity="0.85"/>
+    <rect x="55" y="184" width="100" height="9" rx="4.5" fill="#fff" fill-opacity="0.9"/>
+    <rect x="75" y="201" width="60" height="7" rx="3.5" fill="#fff" fill-opacity="0.28"/>
+      <rect x="30" y="232" width="130" height="9" rx="4.5" fill="#fff" fill-opacity="0.28"/>
+      <rect class="now" x="30" y="231" width="130" height="11" rx="5.5" fill="#a3ff3c" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.2;0.23;1" dur="10s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="258" width="150" height="9" rx="4.5" fill="#fff" fill-opacity="0.28"/>
+      <rect class="now" x="30" y="257" width="150" height="11" rx="5.5" fill="#a3ff3c" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.2;0.23;1" dur="10s" begin="2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="284" width="110" height="9" rx="4.5" fill="#fff" fill-opacity="0.28"/>
+      <rect class="now still" x="30" y="283" width="110" height="11" rx="5.5" fill="#a3ff3c" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.2;0.23;1" dur="10s" begin="4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="310" width="142" height="9" rx="4.5" fill="#fff" fill-opacity="0.28"/>
+      <rect class="now" x="30" y="309" width="142" height="11" rx="5.5" fill="#a3ff3c" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.2;0.23;1" dur="10s" begin="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="336" width="96" height="9" rx="4.5" fill="#fff" fill-opacity="0.28"/>
+      <rect class="now" x="30" y="335" width="96" height="11" rx="5.5" fill="#a3ff3c" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.2;0.23;1" dur="10s" begin="8s" repeatCount="indefinite"/>
+      </rect>
+    <rect x="30" y="378" width="150" height="4" rx="2" fill="#fff" fill-opacity="0.28"/>
+    <rect x="30" y="378" width="62" height="4" rx="2" fill="#a3ff3c"/>
+    <circle cx="92" cy="380" r="5.5" fill="#a3ff3c"/>
+    <path d="M68 402 v20 l-15 -10 z M49 402 h4 v20 h-4 z" fill="#fff" fill-opacity="0.9"/>
+    <circle cx="105" cy="412" r="18" fill="#fff" fill-opacity="0.9"/>
+    <path d="M98 404 h5 v16 h-5 z M107 404 h5 v16 h-5 z" fill="#0d1517"/>
+    <path d="M142 402 v20 l15 -10 z M157 402 h4 v20 h-4 z" fill="#fff" fill-opacity="0.9"/>
+  </g>
+</svg>
