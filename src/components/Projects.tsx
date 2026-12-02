@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type PointerEvent } from "react";
-import { ExternalLink, Terminal, BookOpen, Disc3, Play } from "lucide-react";
+import { ExternalLink, Terminal, BookOpen, Disc3, Keyboard, Music, Play } from "lucide-react";
 
 const projects = [
   {
@@ -39,6 +39,24 @@ const projects = [
     icon: Disc3,
     preview: "/images/discogs-ai-importer-preview.png",
     demo: true,
+  },
+  {
+    name: "plyrix",
+    description:
+      "Synced lyrics for your Plex music library from a self-hosted copy of the LRCLIB database. Every lookup stays on your machine, and audio files are never written.",
+    tech: ["Python", "CLI", "Plex", "Self-Hosted"],
+    url: "https://patrickclery.com/plyrix/",
+    highlight: "Self-Hosted Media Tooling",
+    icon: Music,
+  },
+  {
+    name: "jetbrains-macos-to-linux",
+    description:
+      "Converts a macOS JetBrains keymap into one that works on Linux. Turns ⌘ into Ctrl, merges the inherited macOS defaults, and reports every shortcut collision it resolves.",
+    tech: ["TypeScript", "CLI", "JetBrains"],
+    url: "https://github.com/patrickclery/jetbrains-macos-to-linux",
+    highlight: "Developer Tooling",
+    icon: Keyboard,
   },
 ];
 

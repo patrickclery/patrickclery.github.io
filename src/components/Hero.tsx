@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { FileText, Github, Linkedin, Mail, MapPin } from "lucide-react";
 
 export function Hero() {
   return (
@@ -36,6 +36,15 @@ export function Hero() {
           >
             <Github className="w-5 h-5" />
             GitHub
+          </a>
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="cursor-pointer rounded-lg border border-[var(--color-border)] px-6 py-3 font-semibold text-[var(--color-text)] transition-colors duration-200 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] inline-flex items-center gap-2"
+          >
+            <FileText className="w-5 h-5" />
+            Resume
           </a>
         </nav>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-[var(--color-text-muted)]">
