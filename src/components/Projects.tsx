@@ -43,10 +43,10 @@ const projects = [
   {
     name: "plyrix",
     description:
-      "Synced lyrics from your homelab, not someone else's cloud. plyrix matches your music to a lyrics database you host yourself and never touches an audio file. Tested with Plex; Navidrome and Jellyfin read the same lyric files.",
+      "Why rely on lyrics services that track your metadata? LRCLIB publishes its whole lyrics database as a free download, so you can host it yourself.",
     tech: ["Python", "CLI", "Homelab", "Self-Hosted"],
     url: "https://patrickclery.com/plyrix/",
-    highlight: "Synced Lyrics for Plex",
+    highlight: "Self-hosted lyrics. No cloud required.",
     icon: Music,
     preview: "/images/plyrix-preview.svg",
   },
