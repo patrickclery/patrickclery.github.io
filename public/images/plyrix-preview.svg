@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
-  <title>A phone playing a song with a music note on its cover and lyrics lighting up line by line (lyrics from Echoplex by Nine Inch Nails, CC BY-NC-SA 3.0 US), served by a home server that holds a music server, plyrix and a lyrics database</title>
+  <title>A phone playing Echoplex by Nine Inch Nails with its lyrics lighting up line by line (lyrics from The Slip, CC BY-NC-SA 3.0 US), served by a home server that holds a music server, plyrix and a lyrics database</title>
   <style>
     @media (prefers-reduced-motion: reduce) {
       .now { display: none; }
@@ -17,6 +17,11 @@
       <stop offset="0" stop-color="#a3ff3c" stop-opacity="0.14"/>
       <stop offset="1" stop-color="#a3ff3c" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="dusk" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#3a416b"/>
+      <stop offset="0.5" stop-color="#3b3540"/>
+      <stop offset="1" stop-color="#644c33"/>
+    </linearGradient>
   </defs>
   <rect width="960" height="540" fill="#0F172A"/>
   <rect width="960" height="540" fill="url(#glow)"/>
@@ -48,84 +53,86 @@
   <g transform="translate(70 40)">
     <rect x="8" y="8" width="210" height="460" rx="32" fill="#000" fill-opacity="0.5"/>
     <rect width="210" height="460" rx="32" fill="#1c2526" stroke="#F8FAFC" stroke-width="4"/>
-    <rect x="12" y="12" width="186" height="436" rx="22" fill="#0d1517"/>
-    <rect x="82" y="22" width="46" height="7" rx="3.5" fill="#2c3839"/>
-    <rect x="45" y="46" width="120" height="120" rx="14" fill="#115e59"/>
-    <g fill="#fff" fill-opacity="0.92">
-      <path d="M92 84 L138 74 V88 L92 98 Z"/>
-      <rect x="92" y="90" width="6" height="40"/>
-      <rect x="132" y="80" width="6" height="40"/>
-      <ellipse cx="86" cy="130" rx="12" ry="9" transform="rotate(-18 86 130)"/>
-      <ellipse cx="126" cy="120" rx="12" ry="9" transform="rotate(-18 126 120)"/>
+    <rect x="12" y="12" width="186" height="436" rx="22" fill="url(#dusk)"/>
+    <rect x="90" y="24" width="30" height="4" rx="2" fill="#fff" fill-opacity="0.4"/>
+    <text x="26" y="54" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">Nice and high</text>
+    <text x="26" y="72" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">and far apart</text>
+    <g class="now" opacity="0" font-size="12.5" font-weight="700" fill="#a3ff3c">
+      <text x="26" y="54">Nice and high</text>
+      <text x="26" y="72">and far apart</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.143;0.173;1" dur="17.5s" begin="0.0s" repeatCount="indefinite"/>
     </g>
-    <text x="105" y="192" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" fill-opacity="0.95">Echoplex</text>
-    <text x="105" y="209" text-anchor="middle" font-size="11.5" fill="#fff" fill-opacity="0.55">Nine Inch Nails</text>
-    <text x="105" y="240" text-anchor="middle" font-size="13.5" font-weight="600" fill="#fff" fill-opacity="0.38">Nice and high</text>
-    <text x="105" y="262" text-anchor="middle" font-size="13.5" font-weight="600" fill="#fff" fill-opacity="0.38">and far apart</text>
-    <g class="now" opacity="0" font-size="13.5" font-weight="700" fill="#a3ff3c" text-anchor="middle">
-      <text x="105" y="240">Nice and high</text>
-      <text x="105" y="262">and far apart</text>
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.25;0.28;1" dur="10s" begin="0.0s" repeatCount="indefinite"/>
+    <text x="26" y="90" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">Just like they said</text>
+    <g class="now" opacity="0" font-size="12.5" font-weight="700" fill="#a3ff3c">
+      <text x="26" y="90">Just like they said</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.143;0.173;1" dur="17.5s" begin="2.5s" repeatCount="indefinite"/>
     </g>
-    <text x="105" y="284" text-anchor="middle" font-size="13.5" font-weight="600" fill="#fff" fill-opacity="0.38">Just like they said</text>
-    <g class="now" opacity="0" font-size="13.5" font-weight="700" fill="#a3ff3c" text-anchor="middle">
-      <text x="105" y="284">Just like they said</text>
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.25;0.28;1" dur="10s" begin="2.5s" repeatCount="indefinite"/>
+    <text x="26" y="108" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">I built this place</text>
+    <text x="26" y="126" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">with broken parts</text>
+    <g class="now still" opacity="0" font-size="12.5" font-weight="700" fill="#a3ff3c">
+      <text x="26" y="108">I built this place</text>
+      <text x="26" y="126">with broken parts</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.143;0.173;1" dur="17.5s" begin="5.0s" repeatCount="indefinite"/>
     </g>
-    <text x="105" y="306" text-anchor="middle" font-size="13.5" font-weight="600" fill="#fff" fill-opacity="0.38">I built this place</text>
-    <text x="105" y="328" text-anchor="middle" font-size="13.5" font-weight="600" fill="#fff" fill-opacity="0.38">with broken parts</text>
-    <g class="now still" opacity="0" font-size="13.5" font-weight="700" fill="#a3ff3c" text-anchor="middle">
-      <text x="105" y="306">I built this place</text>
-      <text x="105" y="328">with broken parts</text>
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.25;0.28;1" dur="10s" begin="5.0s" repeatCount="indefinite"/>
+    <text x="26" y="144" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">Just like they said</text>
+    <g class="now" opacity="0" font-size="12.5" font-weight="700" fill="#a3ff3c">
+      <text x="26" y="144">Just like they said</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.143;0.173;1" dur="17.5s" begin="7.5s" repeatCount="indefinite"/>
     </g>
-    <text x="105" y="350" text-anchor="middle" font-size="13.5" font-weight="600" fill="#fff" fill-opacity="0.38">Just like they said</text>
-    <g class="now" opacity="0" font-size="13.5" font-weight="700" fill="#a3ff3c" text-anchor="middle">
-      <text x="105" y="350">Just like they said</text>
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.25;0.28;1" dur="10s" begin="7.5s" repeatCount="indefinite"/>
+    <text x="26" y="162" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">You chip away</text>
+    <text x="26" y="180" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">the old version of you</text>
+    <g class="now" opacity="0" font-size="12.5" font-weight="700" fill="#a3ff3c">
+      <text x="26" y="162">You chip away</text>
+      <text x="26" y="180">the old version of you</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.143;0.173;1" dur="17.5s" begin="10.0s" repeatCount="indefinite"/>
     </g>
-    <rect x="30" y="378.0" width="2.5" height="4.0" rx="1.25" fill="#a3ff3c"/>
-    <rect x="34" y="377.8" width="2.5" height="4.4" rx="1.25" fill="#a3ff3c"/>
-    <rect x="38" y="376.95" width="2.5" height="6.1" rx="1.25" fill="#a3ff3c"/>
-    <rect x="42" y="371.9" width="2.5" height="16.2" rx="1.25" fill="#a3ff3c"/>
-    <rect x="46" y="374.65" width="2.5" height="10.7" rx="1.25" fill="#a3ff3c"/>
-    <rect x="50" y="374.35" width="2.5" height="11.3" rx="1.25" fill="#a3ff3c"/>
-    <rect x="54" y="377.45" width="2.5" height="5.1" rx="1.25" fill="#a3ff3c"/>
-    <rect x="58" y="375.95" width="2.5" height="8.1" rx="1.25" fill="#a3ff3c"/>
-    <rect x="62" y="372.65" width="2.5" height="14.7" rx="1.25" fill="#a3ff3c"/>
-    <rect x="66" y="375.25" width="2.5" height="9.5" rx="1.25" fill="#a3ff3c"/>
-    <rect x="70" y="372.95" width="2.5" height="14.1" rx="1.25" fill="#a3ff3c"/>
-    <rect x="74" y="377.75" width="2.5" height="4.5" rx="1.25" fill="#a3ff3c"/>
-    <rect x="78" y="375.65" width="2.5" height="8.7" rx="1.25" fill="#a3ff3c"/>
-    <rect x="82" y="377.4" width="2.5" height="5.2" rx="1.25" fill="#a3ff3c"/>
-    <rect x="86" y="371.2" width="2.5" height="17.6" rx="1.25" fill="#a3ff3c"/>
-    <rect x="90" y="375.9" width="2.5" height="8.2" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="94" y="375.65" width="2.5" height="8.7" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="98" y="377.15" width="2.5" height="5.7" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="102" y="374.35" width="2.5" height="11.3" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="106" y="372.65" width="2.5" height="14.7" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="110" y="374.65" width="2.5" height="10.7" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="114" y="374.75" width="2.5" height="10.5" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="118" y="377.85" width="2.5" height="4.3" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="122" y="373.75" width="2.5" height="12.5" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="126" y="377.75" width="2.5" height="4.5" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="130" y="371.3" width="2.5" height="17.4" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="134" y="377.05" width="2.5" height="5.9" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="138" y="377.5" width="2.5" height="5.0" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="142" y="376.4" width="2.5" height="7.2" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="146" y="372.8" width="2.5" height="14.4" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="150" y="373.35" width="2.5" height="13.3" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="154" y="374.65" width="2.5" height="10.7" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="158" y="376.7" width="2.5" height="6.6" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="162" y="376.85" width="2.5" height="6.3" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="166" y="372.5" width="2.5" height="15.0" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="170" y="376.7" width="2.5" height="6.6" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="174" y="372.25" width="2.5" height="15.5" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <rect x="178" y="377.85" width="2.5" height="4.3" rx="1.25" fill="#fff" fill-opacity="0.28"/>
-    <path d="M68 402 v20 l-15 -10 z M49 402 h4 v20 h-4 z" fill="#fff" fill-opacity="0.9"/>
-    <circle cx="105" cy="412" r="18" fill="#fff" fill-opacity="0.9"/>
-    <path d="M98 404 h5 v16 h-5 z M107 404 h5 v16 h-5 z" fill="#0d1517"/>
-    <path d="M142 402 v20 l15 -10 z M157 402 h4 v20 h-4 z" fill="#fff" fill-opacity="0.9"/>
+    <text x="26" y="198" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">You'd be surprised</text>
+    <text x="26" y="216" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">at what you can do</text>
+    <g class="now" opacity="0" font-size="12.5" font-weight="700" fill="#a3ff3c">
+      <text x="26" y="198">You'd be surprised</text>
+      <text x="26" y="216">at what you can do</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.143;0.173;1" dur="17.5s" begin="12.5s" repeatCount="indefinite"/>
+    </g>
+    <text x="26" y="234" font-size="12.5" font-weight="700" fill="#fff" fill-opacity="0.45">I'm safe in here</text>
+    <g class="now" opacity="0" font-size="12.5" font-weight="700" fill="#a3ff3c">
+      <text x="26" y="234">I'm safe in here</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.143;0.173;1" dur="17.5s" begin="15.0s" repeatCount="indefinite"/>
+    </g>
+    <text x="26" y="281" font-size="9.5" font-weight="600" fill="#fff" fill-opacity="0.9">0:22</text>
+    <text x="184" y="281" text-anchor="end" font-size="9.5" font-weight="600" fill="#fff" fill-opacity="0.9">4:12</text>
+    <rect x="54" y="275.5" width="2.5" height="5.0" rx="1.25" fill="#a3ff3c"/>
+    <rect x="58" y="275.25" width="2.5" height="5.5" rx="1.25" fill="#a3ff3c"/>
+    <rect x="62" y="274.2" width="2.5" height="7.6" rx="1.25" fill="#a3ff3c"/>
+    <rect x="66" y="268.1" width="2.5" height="19.8" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="70" y="271.45" width="2.5" height="13.1" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="74" y="271.05" width="2.5" height="13.9" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="78" y="274.85" width="2.5" height="6.3" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="82" y="273.05" width="2.5" height="9.9" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="86" y="269.05" width="2.5" height="17.9" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="90" y="272.15" width="2.5" height="11.7" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="94" y="269.35" width="2.5" height="17.3" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="98" y="275.2" width="2.5" height="5.6" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="102" y="272.6" width="2.5" height="10.8" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="106" y="274.75" width="2.5" height="6.5" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="110" y="267.25" width="2.5" height="21.5" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="114" y="272.95" width="2.5" height="10.1" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="118" y="272.6" width="2.5" height="10.8" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="122" y="274.5" width="2.5" height="7.0" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="126" y="271.05" width="2.5" height="13.9" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="130" y="269.0" width="2.5" height="18.0" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="134" y="271.4" width="2.5" height="13.2" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="138" y="271.55" width="2.5" height="12.9" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="142" y="275.35" width="2.5" height="5.3" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="146" y="270.35" width="2.5" height="15.3" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="150" y="275.15" width="2.5" height="5.7" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <rect x="154" y="267.4" width="2.5" height="21.2" rx="1.25" fill="#fff" fill-opacity="0.3"/>
+    <text x="105" y="318" text-anchor="middle" font-size="11.5" fill="#fff" fill-opacity="0.9">Nine Inch Nails</text>
+    <text x="105" y="336" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Echoplex</text>
+    <text x="105" y="352" text-anchor="middle" font-size="10.5" fill="#fff" fill-opacity="0.6">The Slip (2008)</text>
+    <path d="M66 388 v24 l-18 -12 z M43 388 h5 v24 h-5 z" fill="#fff" fill-opacity="0.95"/>
+    <circle cx="105" cy="400" r="24" fill="#fff" fill-opacity="0.16"/>
+    <path d="M97 390 h5 v20 h-5 z M108 390 h5 v20 h-5 z" fill="#fff" fill-opacity="0.95"/>
+    <path d="M144 388 v24 l18 -12 z M162 388 h5 v24 h-5 z" fill="#fff" fill-opacity="0.95"/>
   </g>
   <text x="480" y="530" text-anchor="middle" font-size="13" fill="#F8FAFC" fill-opacity="0.55">Lyrics: “Echoplex” by Nine Inch Nails, from The Slip, CC BY-NC-SA 3.0 US. This picture is shared under the same licence.</text>
 </svg>
