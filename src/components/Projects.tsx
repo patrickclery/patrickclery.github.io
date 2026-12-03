@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type PointerEvent } from "react";
-import { ExternalLink, Terminal, BookOpen, Disc3, Keyboard, Music, Play } from "lucide-react";
+import { ExternalLink, Terminal, BookOpen, Disc3, Music, Play } from "lucide-react";
 
 const projects = [
   {
@@ -49,15 +49,6 @@ const projects = [
     highlight: "Self-Hosted Media Tooling",
     icon: Music,
     preview: "/images/plyrix-preview.svg",
-  },
-  {
-    name: "jetbrains-macos-to-linux",
-    description:
-      "Converts a macOS JetBrains keymap into one that works on Linux. Turns ⌘ into Ctrl, merges the inherited macOS defaults, and reports every shortcut collision it resolves.",
-    tech: ["TypeScript", "CLI", "JetBrains"],
-    url: "https://github.com/patrickclery/jetbrains-macos-to-linux",
-    highlight: "Developer Tooling",
-    icon: Keyboard,
   },
 ];
 
