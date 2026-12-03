@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>A photo of a shelf of CD spines; Claude reads the artist, title and catalogue number from each spine in turn; each album is then added to a Discogs collection</title>
+  <style>
+    .still { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim { display: none; }
+      .still { display: inline; }
+    }
+  </style>
+  <defs>
+    <marker id="lime" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#a3ff3c"/>
+    </marker>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.9">
+      <stop offset="0" stop-color="#a3ff3c" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#a3ff3c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#0F172A"/>
+  <rect width="960" height="540" fill="url(#glow)"/>
+
+  <!-- The photo: a shelf of CD spines, with the box that marks the spine being read -->
+  <rect x="43" y="80" width="264" height="380" rx="16" fill="#000" fill-opacity="0.5"/>
+  <rect x="36" y="72" width="264" height="380" rx="16" fill="#1c2526" stroke="#F8FAFC" stroke-width="4"/>
+  <rect x="56" y="102" width="34" height="306" rx="3" fill="#3f4a5a"/>
+  <rect x="56" y="102" width="5" height="306" rx="2" fill="#fff" fill-opacity="0.14"/>
+  <text transform="translate(78 116) rotate(90)" font-size="13.5" font-weight="700" fill="#F8FAFC">NINE INCH NAILS<tspan dx="10" font-weight="500" fill-opacity="0.85">The Slip</tspan></text>
+  <rect x="94" y="102" width="34" height="306" rx="3" fill="#9f1239"/>
+  <rect x="94" y="102" width="5" height="306" rx="2" fill="#fff" fill-opacity="0.14"/>
+  <text transform="translate(116 116) rotate(90)" font-size="13.5" font-weight="700" fill="#F8FAFC">RADIOHEAD<tspan dx="10" font-weight="500" fill-opacity="0.85">Kid A</tspan></text>
+  <rect x="132" y="102" width="34" height="306" rx="3" fill="#1d4ed8"/>
+  <rect x="132" y="102" width="5" height="306" rx="2" fill="#fff" fill-opacity="0.14"/>
+  <text transform="translate(154 116) rotate(90)" font-size="13.5" font-weight="700" fill="#F8FAFC">PORTISHEAD<tspan dx="10" font-weight="500" fill-opacity="0.85">Dummy</tspan></text>
+  <rect x="170" y="102" width="34" height="306" rx="3" fill="#c2410c"/>
+  <rect x="170" y="102" width="5" height="306" rx="2" fill="#fff" fill-opacity="0.14"/>
+  <text transform="translate(192 116) rotate(90)" font-size="13.5" font-weight="700" fill="#F8FAFC">BOARDS OF CANADA<tspan dx="10" font-weight="500" fill-opacity="0.85">Geogaddi</tspan></text>
+  <rect x="208" y="102" width="34" height="306" rx="3" fill="#e2e8f0"/>
+  <rect x="208" y="102" width="5" height="306" rx="2" fill="#fff" fill-opacity="0.14"/>
+  <text transform="translate(230 116) rotate(90)" font-size="13.5" font-weight="700" fill="#0F172A">MASSIVE ATTACK<tspan dx="10" font-weight="500" fill-opacity="0.85">Mezzanine</tspan></text>
+  <rect x="246" y="102" width="34" height="306" rx="3" fill="#a16207"/>
+  <rect x="246" y="102" width="5" height="306" rx="2" fill="#fff" fill-opacity="0.14"/>
+  <text transform="translate(268 116) rotate(90)" font-size="13.5" font-weight="700" fill="#F8FAFC">APHEX TWIN<tspan dx="10" font-weight="500" fill-opacity="0.85">Selected Ambient Works</tspan></text>
+  <rect x="50" y="408" width="236" height="12" rx="3" fill="#644c33"/>
+  <path d="M48 106 V84 H70" fill="none" stroke="#F8FAFC" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M288 106 V84 H266" fill="none" stroke="#F8FAFC" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M48 418 V440 H70" fill="none" stroke="#F8FAFC" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M288 418 V440 H266" fill="none" stroke="#F8FAFC" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+  <rect class="anim" x="53" y="98" width="40" height="314" rx="5" fill="#a3ff3c" fill-opacity="0.12" stroke="#a3ff3c" stroke-width="4">
+    <animate attributeName="x" values="53;53;91;91;129;129;167;167;205;205;243;243;243;53" keyTimes="0;0.1143;0.1429;0.2571;0.2857;0.4;0.4286;0.5429;0.5714;0.6857;0.7143;0.8286;0.97;1" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.8471;0.8771;0.97;1" dur="14s" repeatCount="indefinite"/>
+  </rect>
+  <rect class="still" x="129" y="98" width="40" height="314" rx="5" fill="#a3ff3c" fill-opacity="0.12" stroke="#a3ff3c" stroke-width="4"/>
+
+  <!-- Photo to Claude, Claude to Discogs -->
+  <path d="M306 262 H336" fill="none" stroke="#a3ff3c" stroke-width="5" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#lime)"/>
+  <path d="M620 262 H650" fill="none" stroke="#a3ff3c" stroke-width="5" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#lime)"/>
+
+  <!-- Claude: the cropped spine and what was read from it -->
+  <rect x="355" y="140" width="264" height="260" rx="12" fill="#000" fill-opacity="0.5"/>
+  <rect x="348" y="132" width="264" height="260" rx="12" fill="#115e59" stroke="#F8FAFC" stroke-width="4"/>
+  <text x="480.0" y="170" text-anchor="middle" font-size="23" font-weight="700" letter-spacing="1.5" fill="#fff">CLAUDE VISION</text>
+  <g class="anim" opacity="0">
+    <rect x="364" y="188" width="232" height="34" rx="3" fill="#3f4a5a" stroke="#a3ff3c" stroke-width="3"/>
+    <text x="374" y="210" font-size="12.5" font-weight="700" fill="#F8FAFC">NINE INCH NAILS<tspan dx="8" font-weight="500" fill-opacity="0.85">The Slip</tspan></text>
+    <text x="366" y="254" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">ARTIST</text>
+    <text x="366" y="276" font-size="19" font-weight="700" fill="#F8FAFC">Nine Inch Nails</text>
+    <text x="366" y="300" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">TITLE</text>
+    <text x="366" y="322" font-size="19" font-weight="700" fill="#F8FAFC">The Slip</text>
+    <text x="366" y="346" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">CAT#</text>
+    <text x="366" y="368" font-size="19" font-weight="700" fill="#F8FAFC">HALO 27</text>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0143;0.1286;0.1429;1" dur="14s" begin="0s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="364" y="188" width="232" height="34" rx="3" fill="#9f1239" stroke="#a3ff3c" stroke-width="3"/>
+    <text x="374" y="210" font-size="12.5" font-weight="700" fill="#F8FAFC">RADIOHEAD<tspan dx="8" font-weight="500" fill-opacity="0.85">Kid A</tspan></text>
+    <text x="366" y="254" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">ARTIST</text>
+    <text x="366" y="276" font-size="19" font-weight="700" fill="#F8FAFC">Radiohead</text>
+    <text x="366" y="300" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">TITLE</text>
+    <text x="366" y="322" font-size="19" font-weight="700" fill="#F8FAFC">Kid A</text>
+    <text x="366" y="346" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">CAT#</text>
+    <text x="366" y="368" font-size="19" font-weight="700" fill="#F8FAFC">CDKIDA 1</text>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0143;0.1286;0.1429;1" dur="14s" begin="2s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="364" y="188" width="232" height="34" rx="3" fill="#1d4ed8" stroke="#a3ff3c" stroke-width="3"/>
+    <text x="374" y="210" font-size="12.5" font-weight="700" fill="#F8FAFC">PORTISHEAD<tspan dx="8" font-weight="500" fill-opacity="0.85">Dummy</tspan></text>
+    <text x="366" y="254" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">ARTIST</text>
+    <text x="366" y="276" font-size="19" font-weight="700" fill="#F8FAFC">Portishead</text>
+    <text x="366" y="300" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">TITLE</text>
+    <text x="366" y="322" font-size="19" font-weight="700" fill="#F8FAFC">Dummy</text>
+    <text x="366" y="346" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">CAT#</text>
+    <text x="366" y="368" font-size="19" font-weight="700" fill="#F8FAFC">828 553-2</text>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0143;0.1286;0.1429;1" dur="14s" begin="4s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="364" y="188" width="232" height="34" rx="3" fill="#c2410c" stroke="#a3ff3c" stroke-width="3"/>
+    <text x="374" y="210" font-size="12.5" font-weight="700" fill="#F8FAFC">BOARDS OF CANADA<tspan dx="8" font-weight="500" fill-opacity="0.85">Geogaddi</tspan></text>
+    <text x="366" y="254" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">ARTIST</text>
+    <text x="366" y="276" font-size="19" font-weight="700" fill="#F8FAFC">Boards of Canada</text>
+    <text x="366" y="300" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">TITLE</text>
+    <text x="366" y="322" font-size="19" font-weight="700" fill="#F8FAFC">Geogaddi</text>
+    <text x="366" y="346" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">CAT#</text>
+    <text x="366" y="368" font-size="19" font-weight="700" fill="#F8FAFC">WARPCD101</text>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0143;0.1286;0.1429;1" dur="14s" begin="6s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="364" y="188" width="232" height="34" rx="3" fill="#e2e8f0" stroke="#a3ff3c" stroke-width="3"/>
+    <text x="374" y="210" font-size="12.5" font-weight="700" fill="#0F172A">MASSIVE ATTACK<tspan dx="8" font-weight="500" fill-opacity="0.85">Mezzanine</tspan></text>
+    <text x="366" y="254" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">ARTIST</text>
+    <text x="366" y="276" font-size="19" font-weight="700" fill="#F8FAFC">Massive Attack</text>
+    <text x="366" y="300" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">TITLE</text>
+    <text x="366" y="322" font-size="19" font-weight="700" fill="#F8FAFC">Mezzanine</text>
+    <text x="366" y="346" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">CAT#</text>
+    <text x="366" y="368" font-size="19" font-weight="700" fill="#F8FAFC">WBRCD4</text>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0143;0.1286;0.1429;1" dur="14s" begin="8s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="364" y="188" width="232" height="34" rx="3" fill="#a16207" stroke="#a3ff3c" stroke-width="3"/>
+    <text x="374" y="210" font-size="12.5" font-weight="700" fill="#F8FAFC">APHEX TWIN<tspan dx="8" font-weight="500" fill-opacity="0.85">Selected Ambient Works</tspan></text>
+    <text x="366" y="254" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">ARTIST</text>
+    <text x="366" y="276" font-size="19" font-weight="700" fill="#F8FAFC">Aphex Twin</text>
+    <text x="366" y="300" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">TITLE</text>
+    <text x="366" y="322" font-size="17" font-weight="700" fill="#F8FAFC">Selected Ambient Works</text>
+    <text x="366" y="346" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">CAT#</text>
+    <text x="366" y="368" font-size="19" font-weight="700" fill="#F8FAFC">AMB 3922 CD</text>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0143;0.1286;0.1429;1" dur="14s" begin="10s" repeatCount="indefinite"/>
+  </g>
+  <g class="still">
+    <rect x="364" y="188" width="232" height="34" rx="3" fill="#1d4ed8" stroke="#a3ff3c" stroke-width="3"/>
+    <text x="374" y="210" font-size="12.5" font-weight="700" fill="#F8FAFC">PORTISHEAD<tspan dx="8" font-weight="500" fill-opacity="0.85">Dummy</tspan></text>
+    <text x="366" y="254" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">ARTIST</text>
+    <text x="366" y="276" font-size="19" font-weight="700" fill="#F8FAFC">Portishead</text>
+    <text x="366" y="300" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">TITLE</text>
+    <text x="366" y="322" font-size="19" font-weight="700" fill="#F8FAFC">Dummy</text>
+    <text x="366" y="346" font-size="12" font-weight="700" letter-spacing="1.5" fill="#a3ff3c">CAT#</text>
+    <text x="366" y="368" font-size="19" font-weight="700" fill="#F8FAFC">828 553-2</text>
+  </g>
+
+  <!-- The Discogs collection: each row lights up once its album is added -->
+  <rect x="667" y="80" width="264" height="380" rx="16" fill="#000" fill-opacity="0.5"/>
+  <rect x="660" y="72" width="264" height="380" rx="16" fill="#0B1220" stroke="#F8FAFC" stroke-width="4"/>
+  <text x="792.0" y="110" text-anchor="middle" font-size="17.5" font-weight="700" letter-spacing="1" fill="#fff">MY DISCOGS COLLECTION</text>
+  <rect x="672" y="130" width="240" height="44" rx="8" fill="#1E293B" fill-opacity="0.45" stroke="#F8FAFC" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="672" y="182" width="240" height="44" rx="8" fill="#1E293B" fill-opacity="0.45" stroke="#F8FAFC" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="672" y="234" width="240" height="44" rx="8" fill="#1E293B" fill-opacity="0.45" stroke="#F8FAFC" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="672" y="286" width="240" height="44" rx="8" fill="#1E293B" fill-opacity="0.45" stroke="#F8FAFC" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="672" y="338" width="240" height="44" rx="8" fill="#1E293B" fill-opacity="0.45" stroke="#F8FAFC" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="672" y="390" width="240" height="44" rx="8" fill="#1E293B" fill-opacity="0.45" stroke="#F8FAFC" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="5 5"/>
+  <g class="anim" opacity="0">
+    <rect x="672" y="130" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="137" width="30" height="30" rx="3" fill="#3f4a5a"/>
+    <circle cx="695" cy="152" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="149" font-size="14.5" font-weight="700" fill="#F8FAFC">The Slip</text>
+    <text x="720" y="166" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Nine Inch Nails</text>
+    <circle cx="892" cy="152" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 152.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0857;0.1157;0.97;1" dur="14s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="672" y="182" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="189" width="30" height="30" rx="3" fill="#9f1239"/>
+    <circle cx="695" cy="204" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="201" font-size="14.5" font-weight="700" fill="#F8FAFC">Kid A</text>
+    <text x="720" y="218" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Radiohead</text>
+    <circle cx="892" cy="204" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 204.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2286;0.2586;0.97;1" dur="14s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="672" y="234" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="241" width="30" height="30" rx="3" fill="#1d4ed8"/>
+    <circle cx="695" cy="256" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="253" font-size="14.5" font-weight="700" fill="#F8FAFC">Dummy</text>
+    <text x="720" y="270" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Portishead</text>
+    <circle cx="892" cy="256" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 256.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3714;0.4014;0.97;1" dur="14s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="672" y="286" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="293" width="30" height="30" rx="3" fill="#c2410c"/>
+    <circle cx="695" cy="308" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="305" font-size="14.5" font-weight="700" fill="#F8FAFC">Geogaddi</text>
+    <text x="720" y="322" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Boards of Canada</text>
+    <circle cx="892" cy="308" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 308.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5143;0.5443;0.97;1" dur="14s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="672" y="338" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="345" width="30" height="30" rx="3" fill="#e2e8f0"/>
+    <circle cx="695" cy="360" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="357" font-size="14.5" font-weight="700" fill="#F8FAFC">Mezzanine</text>
+    <text x="720" y="374" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Massive Attack</text>
+    <circle cx="892" cy="360" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 360.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6571;0.6871;0.97;1" dur="14s" repeatCount="indefinite"/>
+  </g>
+  <g class="anim" opacity="0">
+    <rect x="672" y="390" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="397" width="30" height="30" rx="3" fill="#a16207"/>
+    <circle cx="695" cy="412" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="409" font-size="14.5" font-weight="700" fill="#F8FAFC">Selected Ambient…</text>
+    <text x="720" y="426" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Aphex Twin</text>
+    <circle cx="892" cy="412" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 412.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.8;0.83;0.97;1" dur="14s" repeatCount="indefinite"/>
+  </g>
+  <g class="still">
+    <rect x="672" y="130" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="137" width="30" height="30" rx="3" fill="#3f4a5a"/>
+    <circle cx="695" cy="152" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="149" font-size="14.5" font-weight="700" fill="#F8FAFC">The Slip</text>
+    <text x="720" y="166" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Nine Inch Nails</text>
+    <circle cx="892" cy="152" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 152.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="672" y="182" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="189" width="30" height="30" rx="3" fill="#9f1239"/>
+    <circle cx="695" cy="204" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="201" font-size="14.5" font-weight="700" fill="#F8FAFC">Kid A</text>
+    <text x="720" y="218" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Radiohead</text>
+    <circle cx="892" cy="204" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 204.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="672" y="234" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="241" width="30" height="30" rx="3" fill="#1d4ed8"/>
+    <circle cx="695" cy="256" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="253" font-size="14.5" font-weight="700" fill="#F8FAFC">Dummy</text>
+    <text x="720" y="270" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Portishead</text>
+    <circle cx="892" cy="256" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 256.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="672" y="286" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="293" width="30" height="30" rx="3" fill="#c2410c"/>
+    <circle cx="695" cy="308" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="305" font-size="14.5" font-weight="700" fill="#F8FAFC">Geogaddi</text>
+    <text x="720" y="322" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Boards of Canada</text>
+    <circle cx="892" cy="308" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 308.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="672" y="338" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="345" width="30" height="30" rx="3" fill="#e2e8f0"/>
+    <circle cx="695" cy="360" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="357" font-size="14.5" font-weight="700" fill="#F8FAFC">Mezzanine</text>
+    <text x="720" y="374" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Massive Attack</text>
+    <circle cx="892" cy="360" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 360.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="672" y="390" width="240" height="44" rx="8" fill="#1E293B" stroke="#a3ff3c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="680" y="397" width="30" height="30" rx="3" fill="#a16207"/>
+    <circle cx="695" cy="412" r="5" fill="#0B1220" fill-opacity="0.55"/>
+    <text x="720" y="409" font-size="14.5" font-weight="700" fill="#F8FAFC">Selected Ambient…</text>
+    <text x="720" y="426" font-size="12" fill="#F8FAFC" fill-opacity="0.7">Aphex Twin</text>
+    <circle cx="892" cy="412" r="11" fill="#a3ff3c"/>
+    <path d="M886.5 412.5 l4 4 l7 -8.5" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- The three steps -->
+  <circle cx="96.8" cy="36" r="13" fill="#a3ff3c"/>
+  <text x="96.8" y="42" text-anchor="middle" font-size="16" font-weight="800" fill="#0F172A">1</text>
+  <text x="117.8" y="43" font-size="19" font-weight="700" fill="#F8FAFC">Snap the shelf</text>
+  <circle cx="365.6" cy="36" r="13" fill="#a3ff3c"/>
+  <text x="365.6" y="42" text-anchor="middle" font-size="16" font-weight="800" fill="#0F172A">2</text>
+  <text x="386.6" y="43" font-size="19" font-weight="700" fill="#F8FAFC">Claude reads each spine</text>
+  <circle cx="711.2" cy="36" r="13" fill="#a3ff3c"/>
+  <text x="711.2" y="42" text-anchor="middle" font-size="16" font-weight="800" fill="#0F172A">3</text>
+  <text x="732.2" y="43" font-size="19" font-weight="700" fill="#F8FAFC">Added to Discogs</text>
+</svg>

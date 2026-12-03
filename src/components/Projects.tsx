@@ -37,7 +37,7 @@ const projects = [
     url: "https://patrickclery.com/discogs-ai-importer/",
     highlight: "AI Vision Tooling",
     icon: Disc3,
-    preview: "/images/discogs-ai-importer-preview.png",
+    preview: "/images/discogs-ai-importer-preview.svg",
     demo: true,
   },
   {
