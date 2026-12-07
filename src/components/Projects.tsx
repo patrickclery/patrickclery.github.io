@@ -30,14 +30,14 @@ const projects = [
     live: true,
   },
   {
-    name: "discogs-ai-importer",
+    name: "DiscoFlip",
     description:
       "Why type in albums one at a time? Take a photo of the spines, let AI read every one, and import them all into your Discogs library.",
     tech: ["Next.js", "TypeScript", "Claude Vision", "SQLite"],
-    url: "https://patrickclery.com/discogs-ai-importer/",
+    url: "https://patrickclery.com/discoflip/",
     highlight: "Add a whole stack of CDs to Discogs with one photo.",
     icon: Disc3,
-    preview: "/images/discogs-ai-importer-preview.svg",
+    preview: "/images/discoflip-preview.svg",
     demo: true,
   },
   {
