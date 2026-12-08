@@ -9,7 +9,7 @@
 e:I[45124,["$3","$4","$5","$6","$7"],"ClientPageRoot"]
 f:"/discoflip/demo/_next/static/chunks/43t485k0gs76w.js"
 10:"/discoflip/demo/_next/static/chunks/14pv__owb_4_p.js"
-11:"/discoflip/demo/_next/static/chunks/1ck0ssjow8zkc.js"
+11:"/discoflip/demo/_next/static/chunks/1rgzz0c675_-e.js"
 12:"/discoflip/demo/_next/static/chunks/0dfi18sfotkin.js"
 13:I[62796,["$f","$10","$11","$6","$5","$12"],"default"]
 16:I[32950,["$3","$4","$5","$6","$7"],"OutletBoundary"]
@@ -22,7 +22,7 @@ f:"/discoflip/demo/_next/static/chunks/43t485k0gs76w.js"
 b:X
 b:C
 c:X
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Le",null,{"Component":"$13","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@14","$@15"]}}],[["$","script","script-0",{"src":"/discoflip/demo/_next/static/chunks/43t485k0gs76w.js","async":true}],["$","script","script-1",{"src":"/discoflip/demo/_next/static/chunks/14pv__owb_4_p.js","async":true}],["$","script","script-2",{"src":"/discoflip/demo/_next/static/chunks/1ck0ssjow8zkc.js","async":true}],["$","script","script-3",{"src":"/discoflip/demo/_next/static/chunks/0dfi18sfotkin.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$c"}}]]
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Le",null,{"Component":"$13","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@14","$@15"]}}],[["$","script","script-0",{"src":"/discoflip/demo/_next/static/chunks/43t485k0gs76w.js","async":true}],["$","script","script-1",{"src":"/discoflip/demo/_next/static/chunks/14pv__owb_4_p.js","async":true}],["$","script","script-2",{"src":"/discoflip/demo/_next/static/chunks/1rgzz0c675_-e.js","async":true}],["$","script","script-3",{"src":"/discoflip/demo/_next/static/chunks/0dfi18sfotkin.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$c"}}]]
 1:[["children",{"s":"settings","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
 0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d0820"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DiscoFlip — demo"}],["$","meta","1",{"name":"description","content":"Turn photos of disc shelves into Discogs collection entries."}],["$","link","2",{"rel":"icon","href":"/discoflip/demo/favicon.ico?favicon.42idvnpkxrnqi.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","3",{"rel":"icon","href":"/discoflip/demo/icon.svg?icon.1yjcl0m1hicle.svg","sizes":"any","type":"image/svg+xml"}],["$","link","4",{"rel":"apple-touch-icon","href":"/discoflip/demo/apple-icon.png?apple-icon.1dtthcdlvst-g.png","sizes":"180x180","type":"image/png"}],["$","$L1e","5",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$c"}},"a":"$@20","u":"$@21","b":"discoflip"}
 14:{}
