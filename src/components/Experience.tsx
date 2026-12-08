@@ -26,7 +26,7 @@ const jobs = [
     description:
       "B2B fintech SaaS that collects past-due payments through email campaigns and branded payment portals.",
     highlights: [
-      "Led the team's first AI tooling initiative, rolling out GitHub Copilot and JetBrains AI and driving adoption, which set off the team's wider use of AI.",
+      "Led the team's first AI tooling initiative: rolled out GitHub Copilot and JetBrains AI and coached the 5 developers who rotated through my team, sparking wider use of AI.",
       "Integrated 7 payment processors and standardized how they plug in, cutting each new integration from months to weeks.",
       "Redesigned the customer payment portal into a clean API supporting 10+ payment providers, and wrote the company's first architecture documentation.",
       "Led two production payment incidents to same-day fixes, including reprocessing payments after a processor silently shortened a field limit.",
