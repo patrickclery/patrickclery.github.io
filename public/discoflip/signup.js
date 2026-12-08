@@ -86,6 +86,10 @@
     show(current + 1, true);
   };
 
+  // Editing the field withdraws the error at once, so a corrected address is
+  // never shown as wrong. Continue checks the value again.
+  email.addEventListener('input', clearError);
+
   form.addEventListener('click', (event) => {
     const target = event.target;
     if (!(target instanceof Element)) return;

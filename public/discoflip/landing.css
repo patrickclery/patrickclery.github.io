@@ -332,6 +332,7 @@ h2 {
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -0.025em;
+  text-wrap: balance;
 }
 
 h2::before {
@@ -1264,6 +1265,7 @@ h2::before {
 }
 
 .plan-blurb {
+  flex-grow: 1;
   line-height: 1.5;
 }
 
@@ -1410,6 +1412,17 @@ h2::before {
 
 .cta-band .badges {
   margin-top: var(--sp-lg);
+}
+
+/* The planned label sits on pink, so it takes the ink colour (muted text
+   on pink would fail contrast) and sits just above the badges it qualifies. */
+.cta-band .badges-label {
+  margin: var(--sp-lg) 0 0;
+  color: var(--ink);
+}
+
+.cta-band .badges-label + .badges {
+  margin-top: var(--sp-sm);
 }
 
 .cta-band .badge {
@@ -1559,22 +1572,66 @@ h2::before {
   margin-right: var(--sp-sm);
 }
 
+/* The walk lives in the app hero (see the markup). Below 800px it stacks
+   under the headline; with the script on, 800px and wider put the phone in
+   the hero's second column beside the headline and the step list. */
+.walk-section {
+  align-self: stretch;
+  min-width: 0;
+  margin-top: var(--sp-xl);
+}
+
+.hero-app .walk-section > p {
+  max-width: 62ch;
+  margin: 0 0 var(--sp-md);
+  text-wrap: pretty;
+}
+
 @media (min-width: 800px) {
-  .walk.is-enhanced {
+  .hero-app {
+    display: block;
+    padding-top: calc(64px + var(--sp-xl));
+    padding-bottom: 0;
+  }
+
+  .hero-app:has(.walk.is-enhanced) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 296px;
-    gap: var(--sp-2xl);
-    align-items: center;
+    grid-template-rows: auto auto auto 1fr;
+    gap: 0 var(--sp-2xl);
+    align-items: start;
+    align-content: start;
   }
 
-  .walk.is-enhanced .walk-phones {
-    grid-column: 2;
-    grid-row: 1;
-  }
-
-  .walk.is-enhanced .walk-controls {
+  .hero-app:has(.walk.is-enhanced) .hero-text {
     grid-column: 1;
     grid-row: 1;
+  }
+
+  .hero-app:has(.walk.is-enhanced) .walk-section,
+  .hero-app .walk.is-enhanced {
+    display: contents;
+  }
+
+  .hero-app .walk.is-enhanced .walk-phones {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+  }
+
+  .hero-app:has(.walk.is-enhanced) .walk-section > h2 {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: var(--sp-2xl);
+  }
+
+  .hero-app:has(.walk.is-enhanced) .walk-section > p {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .hero-app .walk.is-enhanced .walk-controls {
+    grid-column: 1;
+    grid-row: 4;
   }
 }
 
