@@ -4,18 +4,17 @@ const jobs = [
   {
     company: "WorkAxle",
     role: "Full-Stack Engineer",
-    period: "Sep 2024 - Present",
+    period: "Sep 2024 - Mar 2026",
     location: "Montreal, QC",
     description:
-      "Workforce management platform using AI and IoT to remove complexity from scheduling and compliance.",
+      "Enterprise workforce management platform: scheduling, time tracking, payroll and compliance for large clients.",
     highlights: [
       "Owned permissions for an enterprise HR platform, controlling what each manager sees across a 5-level org chart, customizable per client.",
-      "Led application security hardening for SOC 2 compliance (Ruby, TypeScript, Auth0), enforcing modern password policies, brute force protection, and eliminating legacy default credentials",
-      "Designed and built Permit.io ReBAC integration (Ruby, Docker, Sidekiq), mapping 9 domain resources into a relationship-based authorization model with feature-flagged sync pipeline",
-      "Built supervisor delegation backend end-to-end (Ruby, gRPC, Protobuf), delivering CRUD operations, access-level filtering, and delegated-tag support across 8 stories",
-      "Enhanced importLocations GraphQL API across 3 microservices (Ruby, TypeScript, gRPC), adding association support and actionable error messages for enterprise branch imports",
-      "Implemented invitation audit logging (Ruby, PostgreSQL, RSpec), delivering full onboarding traceability with 49 TDD-driven tests across 3 invitation types",
+      "Built the team's AI-assisted development setup: wrote the 54 coding rules adopted as the official standard for AI code reviews.",
+      "Automated QA with browser tests that attach a video for every acceptance criterion to the ticket before manual testing.",
       "Ended a CI crisis that was blocking every team: traced 709 failed test runs to a single database bug and stabilized the pipeline.",
+      "Designed the service that lets enterprise clients sync users from their identity provider, with 17 design documents and QA test plans.",
+      "Led security hardening for SOC 2 compliance: stronger password rules, brute-force protection and removal of default credentials.",
     ],
     preview: "/images/workaxle-preview.png",
   },
@@ -25,13 +24,13 @@ const jobs = [
     period: "Jun 2020 - Apr 2024",
     location: "Montreal, QC",
     description:
-      "B2B SaaS for past-due payment collection via email campaigns and branded payment portals.",
+      "B2B fintech SaaS that collects past-due payments through email campaigns and branded payment portals.",
     highlights: [
-      "Built analytics dashboard analyzing 1M+ records in under 1s",
-      "Led team of 5 engineers with code reviews and pair programming",
-      "Split payments API from Rails monolith, scaling team from 3 to 15 engineers",
       "Integrated 7 payment processors and standardized how they plug in, cutting each new integration from months to weeks.",
-      "Presented 50+ live coding demos that became the engineering handbook",
+      "Redesigned the customer payment portal into a clean API supporting 10+ payment providers, and wrote the company's first architecture documentation.",
+      "Led two production payment incidents to same-day fixes, including reprocessing payments after a processor silently shortened a field limit.",
+      "Made the test suite independent of outside payment APIs by simulating 6 processors, so their outages no longer broke our builds.",
+      "Built a one-command deploy tool for 4 environments, and seed data that gave new developers a working setup on day one.",
     ],
     preview: "/images/lexop-preview.png",
   },
@@ -41,10 +40,10 @@ const jobs = [
     period: "Mar 2018 - Nov 2018",
     location: "Vancouver, BC",
     description:
-      "Fisheries management SaaS for accurate catch reporting to government bodies.",
+      "Fisheries management SaaS for catch reporting and government compliance.",
     highlights: [
-      "Modeled fishing industry supply-chain in PostgreSQL",
-      "Built real-time SPA with Turbolinks and WebSockets",
+      "Built 3 commercial apps: 1 in production for 7 years, 2 developed and sold.",
+      "Reviewed code for a team of 4 Rails developers and shared interviewing and onboarding.",
     ],
     preview: "/images/vericatch-preview.png",
   },
@@ -53,10 +52,10 @@ const jobs = [
     role: "Freelance Full-Stack Engineer",
     period: "Jun 2006 - Nov 2012",
     location: "North America",
-    description: "Freelance web development for small businesses.",
+    description:
+      "Freelance web development for small businesses.",
     highlights: [
-      "Subscription sites with paywalls in Ruby on Rails",
-      "Hotel staff HRMS prototype with scheduling system",
+      "Built subscription sites with paywalls and a hotel staff scheduling prototype in Ruby on Rails.",
     ],
     preview: null,
   },
@@ -68,8 +67,8 @@ const jobs = [
     description:
       "SEO-focused web development company with 100+ popular websites.",
     highlights: [
-      "Used Ruby on Rails when it was beta software",
-      "Beta tested official PostgreSQL library in production with 100K+ users",
+      "Built tools that predicted profitable domain names and collected data from 50+ websites.",
+      "Adopted Rails while it was still in beta (2004).",
     ],
     preview: null,
   },
