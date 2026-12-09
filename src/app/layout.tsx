@@ -1,25 +1,29 @@
 import type { Metadata } from "next";
-import { Archivo, Space_Grotesk } from "next/font/google";
+import { IBM_Plex_Sans, Newsreader } from "next/font/google";
 import "./globals.css";
 
-const archivo = Archivo({
+// Newsreader is a text serif drawn for long reading: it gives the name and headings a printed-CV voice.
+const newsreader = Newsreader({
   subsets: ["latin"],
-  variable: "--font-archivo",
+  style: ["normal", "italic"],
+  variable: "--font-newsreader",
   display: "swap",
 });
 
-const spaceGrotesk = Space_Grotesk({
+// IBM Plex Sans keeps dense bullet lists and dates legible, and comes from an engineering tradition.
+const plex = IBM_Plex_Sans({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  weight: ["400", "500", "600"],
+  variable: "--font-plex",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Patrick Clery — Full-Stack Engineer",
+  title: "Patrick Clery · Full-Stack Engineer",
   description:
     "Full-stack engineer since 2004. I inspire Claude to write code. Ruby, React, PostgreSQL, TypeScript. Montreal, Canada.",
   openGraph: {
-    title: "Patrick Clery — Full-Stack Engineer",
+    title: "Patrick Clery · Full-Stack Engineer",
     description:
       "Full-stack engineer since 2004. I inspire Claude to write code.",
     url: "https://patrickclery.com",
@@ -33,13 +37,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html
-      lang="en"
-      className={`${archivo.variable} ${spaceGrotesk.variable}`}
-    >
-      <body className="font-[family-name:var(--font-space-grotesk)] antialiased">
-        {children}
-      </body>
+    <html lang="en" className={`${newsreader.variable} ${plex.variable}`}>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }

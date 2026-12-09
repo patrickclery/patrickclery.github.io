@@ -1,42 +1,44 @@
-import { Github, Linkedin, Mail } from "lucide-react";
-
 export function Footer() {
   return (
-    <footer className="px-6 py-12 border-t border-[var(--color-border)]">
-      <div className="mx-auto max-w-5xl text-center">
-        <div className="flex flex-wrap items-center justify-center gap-6">
-          <a
-            href="mailto:patrick.clery@gmail.com"
-            className="cursor-pointer inline-flex items-center gap-2 text-sm text-[var(--color-accent)] hover:text-green-400 transition-colors duration-200"
-          >
-            <Mail className="w-4 h-4" />
-            patrick.clery@gmail.com
-          </a>
+    <footer className="mt-20 border-t-2 border-ink py-10">
+      <p className="font-serif text-2xl">
+        Hiring, or want to talk shop?{" "}
+        <a href="mailto:patrick.clery@gmail.com" className="link inline-flex min-h-11 items-center">
+          patrick.clery@gmail.com
+        </a>
+      </p>
+      <ul className="no-print mt-4 flex flex-wrap gap-x-6">
+        <li>
           <a
             href="https://www.linkedin.com/in/patrickclery/"
             target="_blank"
             rel="noopener noreferrer"
-            className="cursor-pointer inline-flex items-center gap-2 text-sm text-[var(--color-accent)] hover:text-green-400 transition-colors duration-200"
+            className="link inline-flex min-h-11 items-center"
           >
-            <Linkedin className="w-4 h-4" />
             LinkedIn
           </a>
+        </li>
+        <li>
           <a
             href="https://github.com/patrickclery"
             target="_blank"
             rel="noopener noreferrer"
-            className="cursor-pointer inline-flex items-center gap-2 text-sm text-[var(--color-accent)] hover:text-green-400 transition-colors duration-200"
+            className="link inline-flex min-h-11 items-center"
           >
-            <Github className="w-4 h-4" />
             GitHub
           </a>
-        </div>
-        <div className="mt-6 space-y-1 text-sm text-[var(--color-text-muted)]">
-          <p>English (Native) &middot; French (Professional) &middot; Russian (Elementary)</p>
-          <p>University of Alberta &middot; Computing Sciences</p>
-          <p>BJJ Black Belt</p>
-        </div>
-      </div>
+        </li>
+        <li>
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="link inline-flex min-h-11 items-center"
+          >
+            Resume (PDF)
+          </a>
+        </li>
+      </ul>
     </footer>
   );
 }

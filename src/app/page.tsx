@@ -1,19 +1,25 @@
 import { Hero } from "../components/Hero";
-import { Projects } from "../components/Projects";
-import { VibeCoding } from "../components/VibeCoding";
 import { Experience } from "../components/Experience";
+import { Projects } from "../components/Projects";
 import { Skills } from "../components/Skills";
 import { Footer } from "../components/Footer";
 
 export default function Home() {
   return (
-    <main>
+    <div className="mx-auto max-w-4xl px-6 sm:px-10">
+      <a
+        href="#main"
+        className="no-print sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:bg-paper focus:px-4 focus:py-3 link"
+      >
+        Skip to content
+      </a>
       <Hero />
-      <Projects />
-      <VibeCoding />
-      <Experience />
-      <Skills />
+      <main id="main">
+        <Experience />
+        <Projects />
+        <Skills />
+      </main>
       <Footer />
-    </main>
+    </div>
   );
 }

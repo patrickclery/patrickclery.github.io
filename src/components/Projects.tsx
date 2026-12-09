@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState, type PointerEvent } from "react";
-import { ExternalLink, Terminal, BookOpen, Disc3, Music, Play } from "lucide-react";
 
 const projects = [
   {
@@ -11,7 +10,6 @@ const projects = [
     tech: ["Ruby", "CLI", "AI Tooling"],
     url: "https://patrickclery.com/ruly/",
     highlight: "Vibe Coding Infrastructure",
-    icon: Terminal,
     preview: "/images/ruly-preview.png",
     animated: "/images/ruly-demo.gif",
     demo: true,
@@ -19,11 +17,10 @@ const projects = [
   {
     name: "awesomer",
     description:
-      "Trending open-source tools from curated awesome lists — ranked by real GitHub stars. Updated daily.",
+      "Trending open-source tools from curated awesome lists, ranked by real GitHub stars. Updated daily.",
     tech: ["HTML", "Automation", "Open Source"],
     url: "https://patrickclery.com/awesomer/",
     highlight: "Open Source Curation",
-    icon: BookOpen,
     preview: "/images/awesomer-preview.png",
     animated: "/images/awesomer-demo.gif",
     demo: false,
@@ -36,7 +33,6 @@ const projects = [
     tech: ["Next.js", "TypeScript", "Claude Vision", "SQLite"],
     url: "https://patrickclery.com/discoflip/",
     highlight: "Add a whole stack of CDs to Discogs with one photo.",
-    icon: Disc3,
     preview: "/images/discoflip-preview.svg",
     demo: true,
   },
@@ -47,7 +43,6 @@ const projects = [
     tech: ["Python", "CLI", "Homelab", "Self-Hosted"],
     url: "https://patrickclery.com/plyrix/",
     highlight: "Self-hosted lyrics. No cloud required.",
-    icon: Music,
     preview: "/images/plyrix-preview.svg",
   },
 ];
@@ -82,100 +77,70 @@ export function Projects() {
   }, []);
 
   return (
-    <section ref={sectionRef} id="projects" className="px-6 py-24">
-      <div className="mx-auto max-w-5xl">
-        <h2 className="font-[family-name:var(--font-archivo)] text-3xl font-bold tracking-tight sm:text-4xl">
-          Projects
-        </h2>
-        <p className="mt-4 text-[var(--color-text-muted)] max-w-2xl leading-relaxed">
-          Open-source tools that bridge traditional engineering and AI-assisted
-          development.
-        </p>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2">
-          {projects.map((project) => {
-            const Icon = project.icon;
-            return (
-              <a
-                key={project.name}
-                href={project.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                // Touch has no hover: a tap would otherwise leave the card playing after returning from the new tab.
-                onPointerEnter={(event: PointerEvent) => {
-                  if (
-                    event.pointerType !== "touch" &&
-                    !window.matchMedia("(prefers-reduced-motion: reduce)").matches
-                  ) {
-                    setHovered(project.name);
-                  }
-                }}
-                onPointerLeave={() => setHovered(null)}
-                className="group cursor-pointer rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] overflow-hidden transition-colors duration-200 hover:border-[var(--color-accent)]"
-              >
-                {project.preview && (
-                  <div className="relative w-full aspect-[16/9] overflow-hidden border-b border-[var(--color-border)]">
-                    <img
-                      src={
-                        hovered === project.name && "animated" in project
-                          ? project.animated
-                          : project.preview
-                      }
-                      alt={`${project.name} preview`}
-                      className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
-                      loading="lazy"
-                    />
-                    {project.demo && (
-                      <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-[var(--color-accent)] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[var(--color-bg)]">
-                        <Play className="w-3 h-3 fill-current" />
-                        Live Demo
-                      </span>
-                    )}
-                    {project.live && (
-                      <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-[var(--color-accent-warm)] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[var(--color-bg)]">
-                        <span aria-hidden="true" className="w-2 h-2 rounded-full bg-current" />
-                        Live
-                      </span>
-                    )}
-                  </div>
-                )}
-                <div className="p-6">
-                  <div className="flex items-start justify-between">
-                    <div className="flex items-center gap-3">
-                      <Icon className="w-5 h-5 text-[var(--color-accent)]" />
-                      <h3 className="font-[family-name:var(--font-archivo)] text-xl font-bold font-mono text-[var(--color-text)]">
-                        {project.name}
-                      </h3>
-                    </div>
-                    <ExternalLink className="w-4 h-4 text-[var(--color-text-muted)] opacity-0 group-hover:opacity-100 transition-opacity duration-200" />
-                  </div>
-                  <span className="mt-2 inline-block text-xs font-semibold uppercase tracking-wider text-[var(--color-accent-warm)]">
-                    {project.highlight}
-                  </span>
-                  <p className="mt-3 text-[var(--color-text-muted)] leading-relaxed">
-                    {project.description}
-                  </p>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {project.tech.map((t) => (
-                      <span
-                        key={t}
-                        className="text-xs font-mono px-2 py-1 rounded bg-[var(--color-bg)] text-[var(--color-text-muted)] border border-[var(--color-border)]"
-                      >
-                        {t}
-                      </span>
-                    ))}
-                  </div>
-                  {project.demo && (
-                    <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-accent)]">
-                      <Play className="w-4 h-4 fill-current" />
-                      Try the interactive demo in your browser
-                      <span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1">&rarr;</span>
-                    </span>
-                  )}
-                </div>
-              </a>
-            );
-          })}
-        </div>
+    <section
+      ref={sectionRef}
+      id="projects"
+      aria-labelledby="projects-heading"
+      className="mt-16 border-t border-rule pt-10"
+    >
+      <h2 id="projects-heading" className="font-serif text-4xl font-medium tracking-tight">
+        Projects
+      </h2>
+      <p className="mt-3 max-w-2xl leading-relaxed text-muted">
+        Personal projects built by directing AI coding agents (Claude Code)
+        through specs, phased plans, review and verification.
+      </p>
+      <div className="mt-4 divide-y divide-rule">
+        {projects.map((project) => (
+          <a
+            key={project.name}
+            href={project.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            // Touch has no hover: a tap would otherwise leave the row playing after returning from the new tab.
+            onPointerEnter={(event: PointerEvent) => {
+              if (
+                event.pointerType !== "touch" &&
+                !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+              ) {
+                setHovered(project.name);
+              }
+            }}
+            onPointerLeave={() => setHovered(null)}
+            className="group block py-8 active:opacity-80 sm:grid sm:grid-cols-[16rem_minmax(0,1fr)] sm:gap-x-8"
+          >
+            <img
+              src={
+                hovered === project.name && "animated" in project
+                  ? project.animated
+                  : project.preview
+              }
+              width={1280}
+              height={720}
+              alt={`${project.name} preview`}
+              className="no-print aspect-[16/9] w-full rounded-sm border border-rule object-cover object-top"
+              loading="lazy"
+            />
+            <div className="mt-4 sm:mt-0">
+              <h3 className="font-serif text-2xl font-semibold leading-tight underline decoration-transparent decoration-2 underline-offset-4 transition-colors duration-150 group-hover:decoration-accent">
+                {project.name}
+              </h3>
+              <p className="mt-1 font-serif text-lg italic leading-snug text-muted">
+                {project.highlight}
+              </p>
+              <p className="mt-3 leading-relaxed">{project.description}</p>
+              <p className="mt-3 text-sm leading-relaxed text-muted">
+                <span className="font-semibold text-ink">Tech:</span>{" "}
+                {project.tech.join(", ")}
+              </p>
+              <p className="link mt-3 inline-block text-sm group-hover:text-ink group-hover:decoration-2">
+                {project.url.replace("https://", "").replace(/\/$/, "")}
+                {project.demo && ", with an interactive demo"}
+                {project.live && ", live and updated daily"}
+              </p>
+            </div>
+          </a>
+        ))}
       </div>
     </section>
   );
