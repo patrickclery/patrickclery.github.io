@@ -15,8 +15,8 @@ export default function Home() {
       </a>
       <Hero />
       <main id="main">
-        <Experience />
         <Projects />
+        <Experience />
         <Education />
       </main>
       <Footer />

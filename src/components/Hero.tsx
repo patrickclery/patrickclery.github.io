@@ -5,8 +5,8 @@ const contacts = [
 ];
 
 const sections = [
-  { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
+  { label: "Experience", href: "#experience" },
   { label: "Education", href: "#education" },
 ];
 
