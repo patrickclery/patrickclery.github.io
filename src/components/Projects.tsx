@@ -4,17 +4,6 @@ import { useEffect, useRef, useState, type PointerEvent } from "react";
 
 const projects = [
   {
-    name: "ruly",
-    description:
-      "CLI tool for managing AI assistant rules and configurations. Define, organize, and share the rules that shape how AI assistants behave in your codebase.",
-    tech: ["Ruby", "CLI", "AI Tooling"],
-    url: "https://patrickclery.com/ruly/",
-    highlight: "Vibe Coding Infrastructure",
-    preview: "/images/ruly-preview.png",
-    animated: "/images/ruly-demo.gif",
-    demo: true,
-  },
-  {
     name: "awesomer",
     description:
       "Trending open-source tools from curated awesome lists, ranked by real GitHub stars. Updated daily.",
@@ -44,6 +33,17 @@ const projects = [
     url: "https://patrickclery.com/plyrix/",
     highlight: "Self-hosted lyrics. No cloud required.",
     preview: "/images/plyrix-preview.svg",
+  },
+  {
+    name: "ruly",
+    description:
+      "CLI tool for managing AI assistant rules and configurations. Define, organize, and share the rules that shape how AI assistants behave in your codebase.",
+    tech: ["Ruby", "CLI", "AI Tooling"],
+    url: "https://patrickclery.com/ruly/",
+    highlight: "Vibe Coding Infrastructure",
+    preview: "/images/ruly-preview.png",
+    animated: "/images/ruly-demo.gif",
+    demo: true,
   },
 ];
 
