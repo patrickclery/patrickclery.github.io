@@ -1,4 +1,4 @@
-// App walk-through. Builds three step buttons in #walk-controls, which comes
+// Phone walk-through. Builds three step buttons in #walk-controls, which comes
 // after the three phone screens in the page: under the phone on narrow
 // screens, and placed beside it by the stylesheet on wide ones. Shows one
 // screen at a time and marks the active button. Pressing a button announces
@@ -7,7 +7,7 @@
 // the page; it keeps nothing, sends nothing, moves no focus and never
 // advances by itself.
 (() => {
-  const walk = document.getElementById('app-walk');
+  const walk = document.getElementById('mobile-walk');
   const controls = document.getElementById('walk-controls');
   if (!walk || !controls) {
     return;

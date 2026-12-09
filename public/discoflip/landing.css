@@ -354,7 +354,7 @@ h2::before {
   margin-bottom: 0;
 }
 
-.content a:not(.button, .badge),
+.content a:not(.button),
 .site-footer p a {
   color: var(--heading);
   text-decoration: underline;
@@ -363,7 +363,7 @@ h2::before {
   text-underline-offset: 4px;
 }
 
-.content a:not(.button, .badge):hover,
+.content a:not(.button):hover,
 .site-footer p a:hover {
   text-decoration-thickness: 3px;
 }
@@ -891,80 +891,17 @@ h2::before {
 }
 
 .button-on-pink:focus-visible,
-.button-ink-outline:focus-visible,
-.cta-band .badge:focus-visible {
+.button-ink-outline:focus-visible {
   outline-color: var(--ink);
 }
 
 /* Hero text details */
-.trust,
-.badges-label {
+.trust {
   margin: 0;
   color: var(--text-muted);
   font-size: 14px;
   font-weight: 400;
   line-height: 1.5;
-}
-
-.badges-label {
-  margin-top: var(--sp-sm);
-  margin-bottom: calc(-1 * var(--sp-sm));
-}
-
-/* Store-style badge (original shape, no store artwork or wording) */
-.badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--sp-md);
-}
-
-.badge {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-sm);
-  min-height: 56px;
-  padding: var(--sp-sm) var(--sp-md);
-  border: 2px solid var(--heading);
-  border-radius: 4px;
-  background: transparent;
-  color: var(--heading);
-  text-decoration: none;
-  transition:
-    background-color 200ms ease,
-    color 200ms ease;
-}
-
-.badge:hover {
-  background: var(--heading);
-  color: var(--ink);
-}
-
-.badge-glyph {
-  flex: none;
-  width: 24px;
-  height: 24px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.badge-text {
-  display: grid;
-  min-width: 0;
-}
-
-.badge-line1 {
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 1.3;
-}
-
-.badge-line2 {
-  font-size: 18px;
-  font-weight: 800;
-  line-height: 1.3;
 }
 
 /* Hero phone: the one framed device above the fold */
@@ -1043,6 +980,22 @@ h2::before {
 
 .phone-screen p {
   margin: 0;
+}
+
+/* Browser address bar: plain text, the site shown in a phone's browser */
+.phone-screen .phone-address {
+  padding: var(--sp-xs) var(--sp-sm);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .phone-title {
@@ -1410,31 +1363,6 @@ h2::before {
   margin-top: var(--sp-lg);
 }
 
-.cta-band .badges {
-  margin-top: var(--sp-lg);
-}
-
-/* The planned label sits on pink, so it takes the ink colour (muted text
-   on pink would fail contrast) and sits just above the badges it qualifies. */
-.cta-band .badges-label {
-  margin: var(--sp-lg) 0 0;
-  color: var(--ink);
-}
-
-.cta-band .badges-label + .badges {
-  margin-top: var(--sp-sm);
-}
-
-.cta-band .badge {
-  border-color: var(--ink);
-  color: var(--ink);
-}
-
-.cta-band .badge:hover {
-  background: var(--ink);
-  color: var(--accent);
-}
-
 .content .cta-note {
   margin-top: var(--sp-lg);
   font-size: 14px;
@@ -1442,17 +1370,9 @@ h2::before {
   line-height: 1.5;
 }
 
-/* App page */
-.hero-app::before {
+/* Phone walk-through page */
+.hero-mobile::before {
   display: none;
-}
-
-.hero-app .trust a {
-  color: var(--heading);
-  text-decoration: underline;
-  text-decoration-color: var(--accent);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
 }
 
 .walk {
@@ -1572,7 +1492,7 @@ h2::before {
   margin-right: var(--sp-sm);
 }
 
-/* The walk lives in the app hero (see the markup). Below 800px it stacks
+/* The walk lives in the walk-through page hero (see the markup). Below 800px it stacks
    under the headline; with the script on, 800px and wider put the phone in
    the hero's second column beside the headline and the step list. */
 .walk-section {
@@ -1581,20 +1501,20 @@ h2::before {
   margin-top: var(--sp-xl);
 }
 
-.hero-app .walk-section > p {
+.hero-mobile .walk-section > p {
   max-width: 62ch;
   margin: 0 0 var(--sp-md);
   text-wrap: pretty;
 }
 
 @media (min-width: 800px) {
-  .hero-app {
+  .hero-mobile {
     display: block;
     padding-top: calc(64px + var(--sp-xl));
     padding-bottom: 0;
   }
 
-  .hero-app:has(.walk.is-enhanced) {
+  .hero-mobile:has(.walk.is-enhanced) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 296px;
     grid-template-rows: auto auto auto 1fr;
@@ -1603,33 +1523,33 @@ h2::before {
     align-content: start;
   }
 
-  .hero-app:has(.walk.is-enhanced) .hero-text {
+  .hero-mobile:has(.walk.is-enhanced) .hero-text {
     grid-column: 1;
     grid-row: 1;
   }
 
-  .hero-app:has(.walk.is-enhanced) .walk-section,
-  .hero-app .walk.is-enhanced {
+  .hero-mobile:has(.walk.is-enhanced) .walk-section,
+  .hero-mobile .walk.is-enhanced {
     display: contents;
   }
 
-  .hero-app .walk.is-enhanced .walk-phones {
+  .hero-mobile .walk.is-enhanced .walk-phones {
     grid-column: 2;
     grid-row: 1 / span 4;
   }
 
-  .hero-app:has(.walk.is-enhanced) .walk-section > h2 {
+  .hero-mobile:has(.walk.is-enhanced) .walk-section > h2 {
     grid-column: 1;
     grid-row: 2;
     margin-top: var(--sp-2xl);
   }
 
-  .hero-app:has(.walk.is-enhanced) .walk-section > p {
+  .hero-mobile:has(.walk.is-enhanced) .walk-section > p {
     grid-column: 1;
     grid-row: 3;
   }
 
-  .hero-app .walk.is-enhanced .walk-controls {
+  .hero-mobile .walk.is-enhanced .walk-controls {
     grid-column: 1;
     grid-row: 4;
   }
@@ -1824,7 +1744,6 @@ h2[tabindex="-1"]:focus {
 
 @media (prefers-reduced-motion: reduce) {
   .button,
-  .badge,
   .walk-steps button,
   .faq details,
   .site-header nav a,
