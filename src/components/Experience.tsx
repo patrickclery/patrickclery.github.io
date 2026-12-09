@@ -8,6 +8,7 @@ const jobs = [
     location: "Montreal, QC",
     description:
       "Enterprise workforce management platform: scheduling, time tracking, payroll and compliance for large clients.",
+    tech: ["Ruby on Rails", "TypeScript", "NestJS", "gRPC", "GraphQL", "PostgreSQL", "Auth0", "Docker", "Kubernetes", "GitHub Actions", "Claude Code"],
     highlights: [
       "Owned permissions for an enterprise HR platform, controlling what each manager sees across a 5-level org chart, customizable per client.",
       "Built the team's AI-assisted development setup: wrote the 54 coding rules adopted as the official standard for AI code reviews.",
@@ -25,6 +26,7 @@ const jobs = [
     location: "Montreal, QC",
     description:
       "B2B fintech SaaS that collects past-due payments through email campaigns and branded payment portals.",
+    tech: ["Ruby on Rails", "React", "PostgreSQL", "Sidekiq", "CircleCI", "Docker", "Kubernetes", "GitHub Copilot"],
     highlights: [
       "Led the team's first AI tooling initiative: rolled out GitHub Copilot and JetBrains AI and coached the 5 developers who rotated through my team, sparking wider use of AI.",
       "Integrated 7 payment processors and standardized how they plug in, cutting each new integration from months to weeks.",
@@ -42,6 +44,7 @@ const jobs = [
     location: "Vancouver, BC",
     description:
       "Fisheries management SaaS for catch reporting and government compliance.",
+    tech: ["Ruby on Rails", "PostgreSQL"],
     highlights: [
       "Built 3 commercial apps: 1 in production for 7 years, 2 developed and sold.",
       "Reviewed code for a team of 4 Rails developers and shared interviewing and onboarding.",
@@ -55,6 +58,7 @@ const jobs = [
     location: "North America",
     description:
       "Freelance web development for small businesses.",
+    tech: ["Ruby on Rails"],
     highlights: [
       "Built subscription sites with paywalls and a hotel staff scheduling prototype in Ruby on Rails.",
     ],
@@ -67,6 +71,7 @@ const jobs = [
     location: "Hollywood, FL",
     description:
       "SEO-focused web development company with 100+ popular websites.",
+    tech: ["Ruby on Rails", "PHP"],
     highlights: [
       "Built tools that predicted profitable domain names and collected data from 50+ websites.",
       "Adopted Rails while it was still in beta (2004).",
@@ -120,6 +125,16 @@ export function Experience() {
                       ))}
                     </ul>
                   )}
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {job.tech.map((t) => (
+                      <span
+                        key={t}
+                        className="text-xs font-mono px-2 py-1 rounded bg-[var(--color-bg)] text-[var(--color-text-muted)] border border-[var(--color-border)]"
+                      >
+                        {t}
+                      </span>
+                    ))}
+                  </div>
                 </div>
                 {job.preview && (
                   <div className="mt-3 sm:mt-0 sm:w-64 flex-shrink-0">
