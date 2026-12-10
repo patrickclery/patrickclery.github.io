@@ -47,10 +47,11 @@ export function Hero() {
         </p>
         <div className="mt-6">
           <p className="max-w-2xl text-lg leading-relaxed text-muted">
-            Been building for the web since Rails was in beta and PostgreSQL
-            was the underdog. Twenty years of startups later, I build with
-            Claude. I find what slows a team down and build the tool that
-            fixes it.
+            Anyone can vibe code a feature. Getting it through review,
+            testing, QA and release is a different skill, and I&rsquo;ve been
+            through that cycle thousands of times. I still write the features
+            myself, so the AI setup I build for a team is one I&rsquo;ve
+            already had to ship with.
           </p>
           <div className="no-print mt-8 flex flex-wrap items-center gap-x-8 gap-y-2">
             <a
