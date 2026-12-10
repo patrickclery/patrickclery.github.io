@@ -40,12 +40,13 @@ export function Hero() {
         </address>
       </div>
 
-      <div className="mt-10 border-t-2 border-ink pt-8 md:grid md:grid-cols-[11rem_minmax(0,1fr)] md:gap-x-10">
-        <p className="font-serif text-xl italic leading-snug text-muted md:pt-1">
-          I write the rules. Claude writes the code.
+      <div className="mt-10 border-t-2 border-ink pt-8">
+        <p className="max-w-3xl font-serif text-3xl italic leading-tight sm:text-4xl">
+          I&rsquo;ve led AI adoption at every step of shipping production
+          software, across multiple companies.
         </p>
-        <div className="mt-4 md:mt-0">
-          <p className="max-w-2xl font-serif text-2xl leading-snug">
+        <div className="mt-6">
+          <p className="max-w-2xl text-lg leading-relaxed text-muted">
             Been building for the web since Rails was in beta and PostgreSQL
             was the underdog. Twenty years of startups later, I build with
             Claude. I find what slows a team down and build the tool that

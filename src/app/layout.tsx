@@ -21,11 +21,11 @@ const plex = IBM_Plex_Sans({
 export const metadata: Metadata = {
   title: "Patrick Clery · Full-Stack Engineer",
   description:
-    "Full-stack engineer since 2004. I inspire Claude to write code. Ruby, React, PostgreSQL, TypeScript. Montreal, Canada.",
+    "Full-stack engineer since 2004. I've led AI adoption at every step of shipping production software, across multiple companies. Montreal, Canada.",
   openGraph: {
     title: "Patrick Clery · Full-Stack Engineer",
     description:
-      "Full-stack engineer since 2004. I inspire Claude to write code.",
+      "Full-stack engineer since 2004. I've led AI adoption at every step of shipping production software, across multiple companies.",
     url: "https://patrickclery.com",
     type: "website",
   },
