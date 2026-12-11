@@ -19,7 +19,7 @@ export function Hero() {
             Patrick Clery
           </h1>
           <p className="mt-4 text-lg font-medium">
-            Full-Stack Engineer <span aria-hidden="true" className="text-muted">/</span>{" "}
+            Full-Stack Tech Lead <span aria-hidden="true" className="text-muted">/</span>{" "}
             <span className="font-normal text-muted">Montreal, Canada</span>
           </p>
         </div>

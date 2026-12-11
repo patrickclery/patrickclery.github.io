@@ -19,13 +19,13 @@ const plex = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Patrick Clery · Full-Stack Engineer",
+  title: "Patrick Clery · Full-Stack Tech Lead",
   description:
-    "Full-stack engineer since 2004. I've led AI adoption at every step of shipping production software, across multiple companies. Montreal, Canada.",
+    "Full-stack tech lead, building software since 2004. I've led AI adoption at every step of shipping production software, across multiple companies. Montreal, Canada.",
   openGraph: {
-    title: "Patrick Clery · Full-Stack Engineer",
+    title: "Patrick Clery · Full-Stack Tech Lead",
     description:
-      "Full-stack engineer since 2004. I've led AI adoption at every step of shipping production software, across multiple companies.",
+      "Full-stack tech lead, building software since 2004. I've led AI adoption at every step of shipping production software, across multiple companies.",
     url: "https://patrickclery.com",
     type: "website",
   },
