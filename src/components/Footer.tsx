@@ -3,8 +3,8 @@ export function Footer() {
     <footer className="mt-20 border-t-2 border-ink py-10">
       <p className="font-serif text-2xl">
         Hiring, or want to talk shop?{" "}
-        <a href="mailto:patrick.clery@gmail.com" className="link inline-flex min-h-11 items-center">
-          patrick.clery@gmail.com
+        <a href="mailto:patrick@patrickclery.com" className="link inline-flex min-h-11 items-center">
+          patrick@patrickclery.com
         </a>
       </p>
       <ul className="no-print mt-4 flex flex-wrap gap-x-6">

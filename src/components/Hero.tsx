@@ -1,5 +1,5 @@
 const contacts = [
-  { label: "patrick.clery@gmail.com", href: "mailto:patrick.clery@gmail.com", external: false },
+  { label: "patrick@patrickclery.com", href: "mailto:patrick@patrickclery.com", external: false },
   { label: "linkedin.com/in/patrickclery", href: "https://www.linkedin.com/in/patrickclery/", external: true },
   { label: "github.com/patrickclery", href: "https://github.com/patrickclery", external: true },
 ];
